@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Harshith Kulkarni
+# 👋 Hi there, I'm Harshith Kulkarni
 
 💻 **Sr. Software Engineer @ Tech Mahindra | Google Contractor**  
 🔬 **Keras OSS Contributor** | **GenAI & Multi-Agentic AI Enthusiast**  
